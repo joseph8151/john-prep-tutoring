@@ -48,6 +48,8 @@ body{ background: var(--beige); }
 
 /* Flatten the kept consultation-form's chip controls to match (no pill shape). */
 .choice-label{ border-radius: 2px; }
+.service-area-tags span{ border-radius: 2px; }
+.service-area-tier-name{ font-family: Georgia, 'Times New Roman', serif; }
 
 /* ---- Layout helpers shared by index / native / prep ---- */
 .simple-main{ padding-bottom: 0; }
