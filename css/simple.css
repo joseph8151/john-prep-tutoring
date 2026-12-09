@@ -139,3 +139,26 @@ html[lang="en"] .service-area-tags span{ border-radius: 2px; }
 @media (max-width: 860px){
   html[lang="en"] body{ padding-bottom: 0; }
 }
+
+/* ---- Premium positioning statement — a standalone declaration, not a casual aside ---- */
+.premium-note{
+  border-top: 1px solid rgba(28,26,23,0.26);
+  border-bottom: 1px solid rgba(28,26,23,0.26);
+  padding: 36px 0;
+  margin: 36px 0;
+}
+.premium-note .label-serif{ display:block; margin-bottom:16px; font-size:0.78rem; }
+.premium-note p{
+  font-family: var(--font-kr);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.75;
+  color: var(--charcoal);
+  max-width: 640px;
+  margin: 0;
+}
+.premium-note p + p{ margin-top:14px; font-size:0.98rem; font-weight:500; opacity:0.82; }
+@media (max-width: 720px){
+  .premium-note{ padding:28px 0; margin:28px 0; }
+  .premium-note p{ font-size:1.04rem; }
+}
