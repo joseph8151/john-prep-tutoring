@@ -108,7 +108,7 @@ body{ background: var(--beige); }
 .steps-row .steps-arrow{ color: var(--charcoal); opacity:0.4; font-weight:400; }
 
 /* ---- Brief facts row ---- */
-.facts-row{ display:grid; grid-template-columns: repeat(3, 1fr); gap:32px; margin-top:40px; padding-top:40px; border-top:1px solid rgba(28,26,23,0.14); }
+.facts-row{ display:grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap:32px; margin-top:40px; padding-top:40px; border-top:1px solid rgba(28,26,23,0.14); }
 .facts-row dt{ font-size:0.78rem; color: var(--charcoal); opacity:0.6; margin-bottom:8px; }
 .facts-row dd{ margin:0; font-size:1rem; color: var(--charcoal); font-weight:600; }
 @media (max-width: 720px){ .facts-row{ grid-template-columns: 1fr; gap:20px; } }
